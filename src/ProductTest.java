@@ -45,4 +45,5 @@ public class ProductTest {
         assert product.getCost() == 1200.00;
     }
 
+
 }
