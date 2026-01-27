@@ -81,4 +81,8 @@ public class Product {
                 "\", \"cost\": " +
                 cost + " }";
     }
+
+    public String getId() {
+        return ID;
+    }
 }
