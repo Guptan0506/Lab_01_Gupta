@@ -1,4 +1,5 @@
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 
 public class ProductTest {
     Product product;
@@ -21,6 +22,27 @@ public class ProductTest {
     @org.junit.jupiter.api.Test
     public void testGetCost() {
         assert product.getCost() == 1500.00;
+    }
+
+    @Test
+    public void testSetName() {
+        product.setName("Desktop");
+        assert product.getName().equals("Desktop");
+    }
+    @Test
+    public void testSetDescription() {
+        product.setDescription("A powerful desktop computer");
+        assert product.getDescription().equals("A powerful desktop computer");
+    }
+    @Test
+    public void testSetID() {
+        product.setID("DT2002");
+        assert product.getID().equals("DT2002");
+    }
+    @Test
+    public void testSetCost() {
+        product.setCost(1200.00);
+        assert product.getCost() == 1200.00;
     }
 
 }

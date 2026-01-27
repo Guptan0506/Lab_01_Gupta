@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class SafeInputObject {
     Scanner pipe;
 
-    public SafeInputObject() { this.pipe = new Scanner(System.in);}
+    public SafeInputObject() { this.pipe = new Scanner(System.in); }
 
     public SafeInputObject(Scanner in) { this.pipe = in; }
 

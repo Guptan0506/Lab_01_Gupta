@@ -1,3 +1,5 @@
+import org.junit.jupiter.api.Test;
+
 public class PersonTest {
     Person p = new Person("12345", "John", "Doe", "Mr.", 1990);
 
@@ -24,5 +26,29 @@ public class PersonTest {
         assert p.getYOB() == 1990;
     }
 
-
+    @Test
+    public void testSetIDNum() {
+        p.setIDNum("54321");
+        assert p.getIDNum().equals("54321");
+    }
+    @Test
+    public void testSetFirstName() {
+        p.setFirstName("Jane");
+        assert p.getFirstName().equals("Jane");
+    }
+    @Test
+    public void testSetLastName() {
+        p.setLastName("Smith");
+        assert p.getLastName().equals("Smith");
+    }
+    @Test
+    public void testSetTitle() {
+        p.setTitle("Ms.");
+        assert p.getTitle().equals("Ms.");
+    }
+    @Test
+    public void testSetYOB() {
+        p.setYOB(1985);
+        assert p.getYOB() == 1985;
+    }
 }
